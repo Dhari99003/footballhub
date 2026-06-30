@@ -11,3 +11,24 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+@media (max-width: 768px) {
+  div[style*="grid-template-columns: repeat(2"],
+  div[style*="grid-template-columns: repeat(3"],
+  div[style*="grid-template-columns: repeat(4"] {
+    grid-template-columns: 1fr !important;
+  }
+  div[style*="overflow-x"] table,
+  table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+  div[style*="padding: 32px"],
+  div[style*="padding:32px"] {
+    padding: 16px !important;
+  }
+  h1[style*="font-size: 48px"],
+  h1[style*="font-size:48px"] {
+    font-size: 28px !important;
+  }
+}
